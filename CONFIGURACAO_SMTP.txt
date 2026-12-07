@@ -1,0 +1,15 @@
+CONFIGURAÇÃO DO ENVIO DE E-MAIL
+
+A recuperação de senha utiliza SMTP.
+
+Opção recomendada: configurar variáveis de ambiente no computador/servidor:
+SMARTFIT_SMTP_HOST
+SMARTFIT_SMTP_PORT (ex.: 587)
+SMARTFIT_SMTP_USER
+SMARTFIT_SMTP_PASSWORD
+SMARTFIT_SMTP_FROM
+SMARTFIT_SMTP_STARTTLS (true)
+
+Também é possível preencher os mesmos dados em src/main/webapp/WEB-INF/web.xml nos parâmetros SMTP_*.
+
+Para Gmail, use uma senha de aplicativo na conta que enviará os e-mails; não coloque a senha pessoal da conta no código.
